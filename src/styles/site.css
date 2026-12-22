@@ -1061,3 +1061,8 @@ main:focus { outline: none; }
 /* pointer depth for the hero: logos float in front of the laptop, the name sits behind it */
 .orbit-logo { translate: calc(var(--mx, 0) * var(--z, 1) * -26px) calc(var(--my, 0) * var(--z, 1) * -16px); }
 .intro-name { translate: calc(var(--mx, 0) * 10px) calc(var(--my, 0) * 6px); }
+
+/* Gradient text only paints inside the element's box. With tight negative tracking the last glyph
+   (the "e" in Nikte, the "3" in 23) overhangs that box and gets sliced, so give the paint room on
+   both sides and pull the layout back so nothing shifts. */
+.intro-name h1, .fact-num { padding-inline: 0.12em; margin-inline: -0.12em; padding-block: 0.04em; }
