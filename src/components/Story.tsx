@@ -1,3 +1,4 @@
+import { MaskTitle } from './MaskTitle'
 import { useEffect, useRef, useState } from 'react'
 import { animate, motion, useInView, useMotionValueEvent, useScroll, useTransform, type MotionValue } from 'motion/react'
 import { projects } from '../data'
@@ -161,12 +162,24 @@ export function Reel({ onOpen }: { onOpen: (t: string) => void }) {
     window.addEventListener('resize', measure)
     return () => window.removeEventListener('resize', measure)
   }, [])
+  // Depth inside each card: as the reel slides, its screenshot drifts the other way, as if it sat
+  // a little behind the card's glass. Written straight to a CSS variable, no React renders.
+  useMotionValueEvent(x, 'change', () => {
+    const t = track.current
+    if (!t) return
+    const mid = window.innerWidth / 2
+    for (const el of t.children as HTMLCollectionOf<HTMLElement>) {
+      const r = el.getBoundingClientRect()
+      const off = (r.left + r.width / 2 - mid) / window.innerWidth
+      el.style.setProperty('--px', (Math.max(-1, Math.min(1, off)) * -28).toFixed(1))
+    }
+  })
   const list = FEATURED.map((t) => projects.find((p) => p.title === t)!).filter(Boolean)
   return (
     <section ref={ref} className="reel" aria-labelledby="reel-h" style={{ height: `calc(100svh + ${dist}px)` }}>
       <div className="reel-sticky">
         <div className="reel-head">
-          <h2 id="reel-h" className="h2">Selected work</h2>
+          <MaskTitle id="reel-h">Selected work</MaskTitle>
           <p className="lede">Keep scrolling. Each one shows what it actually produced.</p>
         </div>
         <motion.div ref={track} className="reel-track" style={{ x }}>

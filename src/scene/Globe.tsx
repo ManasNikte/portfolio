@@ -1,6 +1,7 @@
-import { useLayoutEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { Canvas, useFrame, useThree } from '@react-three/fiber'
 import { Html, PerformanceMonitor } from '@react-three/drei'
+import { pointer, trackPointer } from '../lib/pointer'
 import { maxDpr } from '../lib/dpr'
 import * as THREE from 'three'
 import landDots from '../data/land-dots.json'
@@ -235,9 +236,13 @@ function Rig({ steps, progress, reduced, compact, theme }: { steps: GlobeStep[];
     return () => cancelAnimationFrame(id)
   }, [])
   const n = steps.length
+  const look = useRef({ x: 0, y: 0 })
+  useEffect(trackPointer, [])
 
   useFrame(({ clock }, dt) => {
     const d = Math.min(dt, 0.1)
+    look.current.x = THREE.MathUtils.damp(look.current.x, pointer.x, 2.5, d)
+    look.current.y = THREE.MathUtils.damp(look.current.y, pointer.y, 2.5, d)
     smooth.current = reduced ? progress.get() : THREE.MathUtils.damp(smooth.current, progress.get(), 6, d)
     const f = smooth.current * n
     fRef.current = f
@@ -282,7 +287,9 @@ function Rig({ steps, progress, reduced, compact, theme }: { steps: GlobeStep[];
     const halfW = halfH * (size.width / size.height)
     const ox = compact ? 0 : halfW * 0.46
     const oy = compact ? -halfH * 0.38 : 0
-    camera.position.set(ox, oy, dist)
+    // orbit a touch toward the cursor; scaled by distance so city-level zoom stays steady
+    const sway = (dist - R) * 0.06
+    camera.position.set(ox + look.current.x * sway, oy - look.current.y * sway * 0.6, dist)
     camera.lookAt(ox, oy, 0)
   })
 

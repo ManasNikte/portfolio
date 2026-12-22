@@ -1,3 +1,5 @@
+import { MaskTitle } from './MaskTitle'
+import { pauseSmoothScroll } from '../lib/smoothScroll'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { AnimatePresence, motion, useScroll, useSpring, useTransform } from 'motion/react'
 import {
@@ -45,10 +47,14 @@ function Ext({ href, children, className }: { href: string; children: React.Reac
 
 function SectionHead({ id, title, lede }: { id: string; title: string; lede?: string }) {
   return (
-    <Reveal className="section-head">
-      <h2 id={id} className="h2">{title}</h2>
-      {lede && <p className="lede">{lede}</p>}
-    </Reveal>
+    <div className="section-head">
+      <MaskTitle id={id}>{title}</MaskTitle>
+      {lede && (
+        <Reveal delay={0.18}>
+          <p className="lede">{lede}</p>
+        </Reveal>
+      )}
+    </div>
   )
 }
 
@@ -349,6 +355,7 @@ export function ProjectDialog({ title, onClose }: { title: string | null; onClos
     if (!d) return
     if (p && !d.open) d.showModal()
     if (!p && d.open) d.close()
+    pauseSmoothScroll(!!p)
   }, [p])
   const color = p ? categoryColor[p.category] : undefined
   return (

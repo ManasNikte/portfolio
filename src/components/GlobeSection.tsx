@@ -1,3 +1,5 @@
+import { MaskTitle } from './MaskTitle'
+import { scrollToY } from '../lib/smoothScroll'
 import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react'
 import { AnimatePresence, motion, useMotionValueEvent, useScroll, useTransform } from 'motion/react'
 import { useMedia } from '../lib/useMedia'
@@ -57,13 +59,13 @@ function PinnedLayout({ id, title, lede, className, steps, theme, card, rail }: 
     const el = ref.current
     if (!el) return
     const len = el.offsetHeight - window.innerHeight
-    window.scrollTo({ top: el.offsetTop + len * ((i + 0.5) / n), behavior: reduced ? 'auto' : 'smooth' })
+    scrollToY(el.offsetTop + len * ((i + 0.5) / n), { immediate: reduced })
   }
   return (
     <section id={id} ref={ref} className={'xp ' + (className ?? '')} style={{ height: `${n * 75 + 100}svh` }} aria-labelledby={`${id}-h`}>
       <div className="xp-sticky">
         <div className="xp-head">
-          <h2 id={`${id}-h`} className="h2">{title}</h2>
+          <MaskTitle id={`${id}-h`}>{title}</MaskTitle>
           <p className="lede">{lede}</p>
         </div>
         <div className="xp-globe" aria-hidden="true">
@@ -138,7 +140,7 @@ function FlowLayout({ id, title, lede, className, steps, theme, card }: Props) {
   return (
     <section id={id} ref={ref} className={'xp xp-flow ' + (className ?? '')} aria-labelledby={`${id}-h`}>
       <div className="xp-flow-head">
-        <h2 id={`${id}-h`} className="h2">{title}</h2>
+        <MaskTitle id={`${id}-h`}>{title}</MaskTitle>
         <p className="lede">{lede}</p>
       </div>
       <div className="xp-flow-globe" aria-hidden="true">

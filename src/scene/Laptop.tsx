@@ -1,7 +1,8 @@
-import { useLayoutEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { Canvas, useFrame, useThree } from '@react-three/fiber'
 import { ContactShadows, Environment, Html, Lightformer, PerformanceMonitor, RoundedBox } from '@react-three/drei'
 import { maxDpr } from '../lib/dpr'
+import { pointer, trackPointer } from '../lib/pointer'
 import type { MotionValue } from 'motion/react'
 import * as THREE from 'three'
 import { RectAreaLightUniformsLib } from 'three/examples/jsm/lights/RectAreaLightUniformsLib.js'
@@ -347,6 +348,10 @@ function Rig({ progress, screen, screenInteractive, reducedMotion, compact }: Pr
     return () => cancelAnimationFrame(id)
   }, [])
   const camera = useThree((s) => s.camera) as THREE.PerspectiveCamera
+  // Pointer parallax: the camera drifts a little toward the cursor, like looking around an object on a desk.
+  const pt = useRef({ sx: 0, sy: 0 })
+  useEffect(trackPointer, [])
+  const fov = useRef(32)
   const size = useThree((s) => s.size)
   const v = useMemo(
     () => ({
@@ -368,7 +373,11 @@ function Rig({ progress, screen, screenInteractive, reducedMotion, compact }: Pr
 
   useFrame(({ clock }, dt) => {
     const target = progress.get()
-    smooth.current = reducedMotion ? target : THREE.MathUtils.damp(smooth.current, target, 5, Math.min(dt, 0.1))
+    const step = Math.min(dt, 0.1)
+    smooth.current = reducedMotion ? target : THREE.MathUtils.damp(smooth.current, target, 5, step)
+    const ps = pt.current
+    ps.sx = THREE.MathUtils.damp(ps.sx, pointer.x, 3, step)
+    ps.sy = THREE.MathUtils.damp(ps.sy, pointer.y, 3, step)
     const p = smooth.current
 
     const open = easeInOut(range(p, PHASE.open[0], PHASE.open[1]))
@@ -431,6 +440,10 @@ function Rig({ progress, screen, screenInteractive, reducedMotion, compact }: Pr
     v.followLook.set(base.x + sx, 0.1, base.z - 0.3 + sz)
     v.cam.lerpVectors(v.introCam, v.followCam, away)
     v.look.lerpVectors(v.introLook, v.followLook, away)
+    // parallax, strongest on the closed laptop and gone by the time we dive into the screen
+    const par = (1 - zoom) * (1 - 0.55 * away)
+    v.cam.x += ps.sx * 0.55 * par
+    v.cam.y -= ps.sy * 0.32 * par
 
     if (anchor.current) {
       anchor.current.getWorldPosition(v.center)
@@ -443,6 +456,13 @@ function Rig({ progress, screen, screenInteractive, reducedMotion, compact }: Pr
     const dist = Math.max(DISPLAY.h / 2 / Math.tan(vfov / 2) / fill, DISPLAY.w / 2 / (Math.tan(vfov / 2) * aspect) / fill)
     v.end.copy(v.center).addScaledVector(v.normal, dist)
     camera.position.lerpVectors(v.cam, v.end, zoom)
+    // A slight lens widening at the top of each flight reads as speed. Off once the camera fits the screen.
+    const wantFov = reducedMotion ? 32 : 32 + flyLift * 5 * (1 - zoom)
+    if (Math.abs(fov.current - wantFov) > 0.01) {
+      fov.current = wantFov
+      camera.fov = wantFov
+      camera.updateProjectionMatrix()
+    }
 
     v.tmp.lerpVectors(v.look, v.center, Math.max(zoom, open * 0.35 * (1 - away)))
     camera.lookAt(v.tmp)

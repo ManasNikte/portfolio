@@ -1,3 +1,4 @@
+import { scrollToEl } from './lib/smoothScroll'
 import { useEffect, useState } from 'react'
 import { motion, useScroll, useSpring } from 'motion/react'
 import { links } from './data'
@@ -67,7 +68,7 @@ export default function App() {
   const [project, setProject] = useState<string | null>(null)
   const pickTech = (t: string) => {
     setTech(t)
-    document.getElementById('work')?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })
+    scrollToEl(document.getElementById('work'), { immediate: matchMedia('(prefers-reduced-motion: reduce)').matches })
   }
   return (
     <>

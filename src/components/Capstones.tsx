@@ -1,3 +1,4 @@
+import { MaskTitle } from './MaskTitle'
 import { useEffect, useRef, useState } from 'react'
 import { AnimatePresence, motion, useInView, useScroll, useTransform } from 'motion/react'
 import { projects } from '../data'
@@ -141,7 +142,7 @@ export function Capstones() {
   return (
     <section id="capstones" className="section capstones" aria-labelledby="cap-h">
       <motion.div className="section-head" initial={{ opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '-80px' }} transition={{ duration: 0.7, ease: EASE }}>
-        <h2 id="cap-h" className="h2">Two degrees, two capstones</h2>
+        <MaskTitle id="cap-h">Two degrees, two capstones</MaskTitle>
         <p className="lede">One for each degree: an ML system for women&rsquo;s health that became a published paper, and a monitoring system built for an industry partner&rsquo;s cold-storage plants.</p>
       </motion.div>
       <Capstone

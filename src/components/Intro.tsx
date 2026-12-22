@@ -1,3 +1,4 @@
+import { scrollToEl } from '../lib/smoothScroll'
 import { lazy, Suspense, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { animate, AnimatePresence, motion, useMotionValueEvent, useScroll, useTransform, type MotionValue } from 'motion/react'
 import ScreenOS from '../os/ScreenOS'
@@ -42,7 +43,7 @@ function OrbitLogo({ p, i, n, compact }: { p: MotionValue<number>; i: number; n:
   const scale = useTransform(p, [start, end], [1, 0.15])
   const opacity = useTransform(p, [0, end - 0.012, end], [1, 1, 0])
   return (
-    <motion.span className="orbit-logo" style={{ x, y, scale, opacity, ['--d' as string]: `${(i % 6) * 0.4}s` }}>
+    <motion.span className="orbit-logo" style={{ x, y, scale, opacity, ['--d' as string]: `${(i % 6) * 0.4}s`, ['--z' as string]: 0.6 + ((i * 7) % 5) * 0.25 }}>
       <LogoTile name={ORBIT[i]} size={compact ? 34 : Math.round(Math.min(76, Math.max(44, (typeof window === 'undefined' ? 1440 : window.innerWidth) / 30)))} />
     </motion.span>
   )
@@ -220,7 +221,7 @@ export function Intro({ onOpenProject }: { onOpenProject: (t: string) => void })
 
   const skip = () => {
     const next = ref.current?.nextElementSibling as HTMLElement | null
-    next?.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth' })
+    scrollToEl(next, { immediate: reduced })
   }
 
   if (!gl) {

@@ -29,6 +29,11 @@
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: 80px; }
 html, body { overflow-x: clip; }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+/* Lenis drives wheel scrolling on desktop; native smooth scrolling would fight it */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: hidden; }
 
 body {
   margin: 0;
@@ -1044,3 +1049,15 @@ main:focus { outline: none; }
 .xp-flow.xp-study .xp-card.is-on { border-color: rgb(96 165 250 / 0.5); }
 .xp-flow .st-certs { max-height: none; overflow: visible; }
 @media (min-width: 640px) { .xp-flow-cards { padding-left: var(--gutter); padding-right: var(--gutter); } .xp-flow-globe { height: 40svh; } }
+
+/* heading mask reveal: each word rises out of its own clipped line box */
+.mask-word { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: 0.08em; margin-bottom: -0.08em; }
+.mask-inner { display: inline-block; transform-origin: 0 100%; will-change: transform; }
+
+/* reel parallax: --px is set from the reel's position; the image is oversized so edges never show */
+.reel-img img { translate: calc(var(--px, 0) * 1px) 0; scale: 1.08; }
+@media (prefers-reduced-motion: reduce) { .reel-img img { translate: none; scale: none; } }
+
+/* pointer depth for the hero: logos float in front of the laptop, the name sits behind it */
+.orbit-logo { translate: calc(var(--mx, 0) * var(--z, 1) * -26px) calc(var(--my, 0) * var(--z, 1) * -16px); }
+.intro-name { translate: calc(var(--mx, 0) * 10px) calc(var(--my, 0) * 6px); }
