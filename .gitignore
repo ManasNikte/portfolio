@@ -1,0 +1,10 @@
+node_modules
+dist
+*.tsbuildinfo
+.DS_Store
+.env*
+# local tooling and notes
+.playwright-cli
+.taste-skill
+DESIGN.md
+src/data/old-site-text.txt

@@ -1,0 +1,1322 @@
+{
+  "experience": [
+    {
+      "title": "Graduate Teaching Assistant",
+      "company": "Northeastern University, Experiential Digital Global Education (EDGE)",
+      "period": "Sep 2025 – Present",
+      "location": "Boston, MA",
+      "employment": "Part-time",
+      "description": [
+        "Teaching assistant for Introduction to Business Analytics, delivered online through the EDGE team; recommended for the role by the course instructor and the main point of contact for a cohort of 91 students.",
+        "Monitor learner performance metrics across the cohort and reach out early to students falling behind, rather than after they have already missed a deadline.",
+        "Answer 40+ forum posts and support tickets a week, and pass recurring student questions back to the instructor as concrete fixes to the course.",
+        "Log course and grading changes as they happen so the full four-person course team works from one current record."
+      ],
+      "skills": [
+        "Teaching",
+        "Business Analytics",
+        "Assessment & Feedback",
+        "Student Mentoring",
+        "Online Course Delivery"
+      ],
+      "type": "work"
+    },
+    {
+      "title": "RSO Proctor",
+      "company": "Northeastern University",
+      "period": "Aug 2026 – Dec 2026",
+      "location": "Boston, MA",
+      "employment": "Part-time",
+      "description": [
+        "Handle visitor and guest management for university residence halls, checking credentials and authorizing entry for residents and their guests.",
+        "Keep access records accurate and follow university safety and escalation procedures on every shift."
+      ],
+      "skills": [
+        "Visitor Management",
+        "Access Control",
+        "Record Keeping",
+        "Communication"
+      ],
+      "type": "work"
+    },
+    {
+      "title": "Data Engineer",
+      "company": "NM Infocom",
+      "period": "Jan 2025 – Aug 2025",
+      "location": "Mumbai Metropolitan Region",
+      "employment": "Full-time · On-site",
+      "description": [
+        "Designed and deployed AWS data infrastructure from scratch (S3, Glue, Athena, DynamoDB), consolidating 50+ heterogeneous sources into a single pipeline.",
+        "Wrote the Glue ETL jobs and crawlers in Python that ingest, catalog, and transform raw data into query-ready Athena tables, cutting processing turnaround from about three days to under 10 minutes.",
+        "Built automated anomaly detection that removed roughly 15 hours a week of manual troubleshooting, and sized DynamoDB capacity to serve 1,000+ daily reads at low latency.",
+        "Replaced static Excel reporting with live SQL-backed dashboards, roughly doubling the speed of the management decision cycle."
+      ],
+      "skills": [
+        "AWS",
+        "Glue",
+        "S3",
+        "Athena",
+        "DynamoDB",
+        "Python",
+        "SQL",
+        "ETL"
+      ],
+      "type": "work"
+    },
+    {
+      "title": "Data Analyst",
+      "company": "Nine Ninety Productions",
+      "period": "Jan 2025 – Apr 2025",
+      "location": "Mumbai, Maharashtra",
+      "employment": "Part-time",
+      "description": [
+        "Built Tableau dashboards tracking production costs and timelines, replacing manual Excel reporting.",
+        "Ran revenue analysis that identified low-margin accounts, helping leadership reallocate toward higher-margin work."
+      ],
+      "skills": [
+        "Tableau",
+        "Revenue Analysis",
+        "Stakeholder Reporting",
+        "Excel"
+      ],
+      "type": "work"
+    },
+    {
+      "title": "Web Development Intern",
+      "company": "Macksofy Technologies Pvt Ltd",
+      "period": "Jun 2024 – Dec 2024",
+      "location": "Mumbai, Maharashtra",
+      "employment": "Internship · Hybrid",
+      "description": [
+        "Profiled and rewrote 20+ SQL queries and API endpoints, cutting page-load time by roughly 30%.",
+        "Led knowledge-sharing sessions on SQL optimization for a 10-person engineering team.",
+        "Hardened the application against SQL injection by applying OWASP standards."
+      ],
+      "skills": [
+        "SQL",
+        "React.js",
+        "PHP",
+        "JavaScript",
+        "API Optimization"
+      ],
+      "type": "work"
+    },
+    {
+      "title": "Full Stack Developer",
+      "company": "WitJab Technologies",
+      "period": "Jan 2022 – Dec 2024",
+      "location": "Mumbai, Maharashtra",
+      "employment": "Independent practice",
+      "description": [
+        "Delivered 12+ production web applications for 15+ paying clients across e-commerce, healthcare, and SaaS, building each one end to end in MERN, Django, Flask, or PHP/MySQL.",
+        "Managed every engagement single-handedly the way a project manager would — requirements, scope, timelines, demos, sign-off — then built, deployed, and maintained the system myself.",
+        "Built role-based access control, JWT authentication, and REST APIs across those applications, and migrated 500K+ records off legacy on-prem systems to AWS and MongoDB Atlas with zero data loss.",
+        "Hardened client applications against SQL injection with parameterized queries and tuned slow MySQL queries with better indexing.",
+        "Shipped CRM platforms for Evaraa Relaxation Salon, NM Infocom, IR Recordings, and FlickDrive; the NM Infocom engagement led directly to being hired onto their data team."
+      ],
+      "skills": [
+        "MERN Stack",
+        "Django",
+        "Flask",
+        "PHP",
+        "MySQL",
+        "MongoDB",
+        "REST APIs",
+        "RBAC",
+        "JWT",
+        "Client Delivery"
+      ],
+      "type": "work"
+    },
+    {
+      "title": "Campus Ambassador",
+      "company": "International MUN",
+      "period": "Dec 2021 – Jan 2022",
+      "location": "Remote",
+      "description": [
+        "Promoted international Model United Nations conferences and engaged students to increase participation."
+      ],
+      "skills": [
+        "Leadership",
+        "Communication",
+        "Marketing"
+      ],
+      "type": "work"
+    },
+    {
+      "title": "Campus Ambassador",
+      "company": "TechLearn.live",
+      "period": "Nov 2021 – Dec 2021",
+      "location": "Remote",
+      "description": [
+        "Represented TechLearn.live on campus, organizing workshops and promoting technical learning resources."
+      ],
+      "skills": [
+        "Community Building",
+        "Public Speaking"
+      ],
+      "type": "work"
+    },
+    {
+      "title": "Business Development & Marketing Intern",
+      "company": "Tutedude",
+      "period": "Nov 2021 – Dec 2021",
+      "location": "Remote",
+      "description": [
+        "Supported business development strategy and marketing campaigns to expand the platform's reach."
+      ],
+      "skills": [
+        "Business Development",
+        "Marketing Strategy"
+      ],
+      "type": "work"
+    },
+    {
+      "title": "MS in Business Analytics",
+      "company": "Northeastern University, D'Amore-McKim School of Business",
+      "period": "Sep 2025 – Dec 2026",
+      "location": "Boston, MA",
+      "employment": "Expected Dec 2026",
+      "description": [
+        "Coursework: Statistical Modeling, Data Management & Big Data, Machine Learning, Business Intelligence, Data Mining, Supply Chain Analytics, Information Visuals & Dashboards.",
+        "Building business strategy and analytics on top of a computer engineering foundation."
+      ],
+      "skills": [
+        "Statistical Modeling",
+        "Machine Learning",
+        "Business Intelligence",
+        "Data Mining",
+        "Supply Chain Analytics"
+      ],
+      "type": "education"
+    },
+    {
+      "title": "Global Field Study in the Netherlands & Belgium",
+      "company": "Northeastern University",
+      "period": "Feb 2026 – Mar 2026",
+      "location": "Amsterdam · Rotterdam · Brussels · The Hague",
+      "description": [
+        "Studied LG Electronics' global brand integration and consumer data navigation in the European market.",
+        "Investigated sustainable energy grids at The Hague and Rotterdam's floating farms as responses to land scarcity.",
+        "Examined industrial precision and supply chain management at Johnson & Johnson in Brussels.",
+        "Evaluated digital resilience and IP protection in heritage industries moving to digital marketing."
+      ],
+      "skills": [
+        "Global Strategy",
+        "Supply Chain",
+        "Sustainability",
+        "Brand Integration"
+      ],
+      "type": "education"
+    },
+    {
+      "title": "BE in Computer Engineering",
+      "company": "University of Mumbai",
+      "period": "Sep 2021 – May 2025",
+      "location": "Mumbai, India",
+      "description": [
+        "Coursework in Data Structures & Algorithms, DBMS, Software Engineering, Cloud Computing, Machine Learning, AI, NLP, Big Data Analytics, and Cryptography & System Security.",
+        "Published research: OvaCare in Machine Learning, at the ICTMT-25 International Conference in April 2025.",
+        "First Prize at the Nirmaan National Hackathon in February 2023, and President of the Coding Club from September 2023 to April 2024."
+      ],
+      "skills": [
+        "Computer Science",
+        "Algorithms",
+        "DBMS",
+        "Software Engineering",
+        "Machine Learning"
+      ],
+      "type": "education"
+    }
+  ],
+  "practices": [
+    {
+      "label": "Software Engineering",
+      "series": "s4",
+      "points": [
+        "Full-stack apps in MERN, Django, Flask and PHP/MySQL",
+        "REST API design, JWT auth and role-based access control",
+        "Schema design, query profiling and performance tuning",
+        "12+ production applications shipped to paying clients"
+      ]
+    },
+    {
+      "label": "Data & Cloud Engineering",
+      "series": "s2",
+      "points": [
+        "Production AWS pipelines (S3, Glue, Athena, DynamoDB)",
+        "Databricks Lakehouse with PySpark and Delta Lake",
+        "Streaming with Kafka and Redpanda, plus dbt on Snowflake",
+        "High-volume API ingestion, de-duplication and rule pipelines"
+      ]
+    },
+    {
+      "label": "AI & LLM Engineering",
+      "series": "s1",
+      "points": [
+        "LLM pipelines with schema-validated structured outputs",
+        "RAG: embeddings, retrieval, function calling, citations",
+        "Computer-use and browser agents with deterministic replay",
+        "Human-in-the-loop design and approval gates"
+      ]
+    },
+    {
+      "label": "Applied ML & Modeling",
+      "series": "s3",
+      "points": [
+        "PLS regression and signal processing written from scratch",
+        "Model drift detection and automated recalibration",
+        "Predictive modeling in Python, R, PyTorch and scikit-learn",
+        "Ablation studies, cross-validation and hypothesis testing"
+      ]
+    },
+    {
+      "label": "Analysis & Reporting",
+      "series": "ink",
+      "points": [
+        "Requirements gathering and stakeholder alignment",
+        "Turning business goals into metrics and KPIs",
+        "Dashboards in Tableau and Power BI when they are the right answer",
+        "Decision support and executive reporting"
+      ]
+    }
+  ],
+  "recognition": [
+    {
+      "label": "Published research",
+      "detail": "OvaCare in Machine Learning, ICTMT-25 International Conference, April 2025"
+    },
+    {
+      "label": "First Prize",
+      "detail": "Nirmaan National Hackathon, national level, India, February 2023"
+    },
+    {
+      "label": "President of Coding Club",
+      "detail": "Ran hackathons and peer mentorship, September 2023 to April 2024"
+    },
+    {
+      "label": "Client delivery",
+      "detail": "12+ production applications for 15+ paying clients over three years"
+    }
+  ],
+  "numbers": [
+    {
+      "metric": "Years building and shipping software for paying clients",
+      "value": "3+"
+    },
+    {
+      "metric": "Production applications shipped",
+      "value": "12+"
+    },
+    {
+      "metric": "Clients delivered to, end to end",
+      "value": "15+"
+    },
+    {
+      "metric": "Records migrated off legacy systems, zero data loss",
+      "value": "500K+"
+    },
+    {
+      "metric": "Data sources consolidated into one AWS pipeline",
+      "value": "50+"
+    },
+    {
+      "metric": "Reporting turnaround after that pipeline",
+      "value": "~3 days → <10 min"
+    },
+    {
+      "metric": "Job postings swept per run by Job Autopilot",
+      "value": "~160K"
+    },
+    {
+      "metric": "Published research",
+      "value": "ICTMT-25, Apr 2025"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Heat Ledger",
+      "category": "Software & Systems",
+      "description": "A capstone system for an industry partner, built end to end. Every night it reads three cold-storage plants' ammonia-refrigeration exports alongside twelve operations feeds, explains away every warm spell it can from cleaning, defrost, deliveries, door logs and weather, and escalates only what nobody can account for. A per-room ridge model with conformal bounds judges whether a known cause was actually big enough to explain the heat, and CUSUM catches the slow drifts. Nothing reaches anyone until a plant manager approves it, and safety alerts can never send themselves.",
+      "tech": [
+        "Python",
+        "pandas",
+        "NumPy",
+        "Contextual",
+        "PWA",
+        "Gemini"
+      ],
+      "status": "Private repository · client data under NDA",
+      "highlights": [
+        "685 controller alarms became 172 real alerts",
+        "Flagged a compressor losing oil 44 days early",
+        "970 quoted numbers re-checked at source, 0 wrong",
+        "Blind test on a new client: 90 of 90 faults found"
+      ]
+    },
+    {
+      "title": "Job Autopilot",
+      "category": "Software & Systems",
+      "description": "A local AI pipeline that sweeps about 160,000 job postings from roughly 4,000 public boards in four minutes, drops most of them on rules before any model call, screens the rest with schema-validated LLM verdicts, and renders tailored PDFs with measured line-fit checks. It reads employer replies back out of an inbox to keep every application current, wakes the laptop to run with the lid shut, and syncs summaries to a hosted dashboard. A person approves every submit.",
+      "tech": [
+        "Python",
+        "Flask",
+        "Claude API",
+        "Supabase",
+        "SQLite",
+        "Chrome MV3"
+      ],
+      "link": "https://github.com/ManasNikte/job-autopilot",
+      "linkLabel": "View repository",
+      "highlights": [
+        "~160K postings from ~4K boards, swept in ~4 min",
+        "1,619 dropped by rules before any model call",
+        "Reads its own Claude usage and stops at 95%",
+        "124 tests, incl. RLS against a real Postgres"
+      ]
+    },
+    {
+      "title": "Learning Auto Pilot",
+      "category": "Software & Systems",
+      "description": "A personal course platform for the five subjects of software engineering interviews: DSA, SQL, APIs, system design and microservices. Each of 100 concepts is taught as a scene in a narrated 3D film, then followed by exercises, a hands-on assignment and a LeetCode-style coding problem with hidden tests, all on a weekly plan that says whether you are on track. Learner code runs in the browser in sandboxed workers: JavaScript in a Web Worker, Python in Pyodide, SQL in sql.js. It is a static site with no server and no sign-up.",
+      "tech": [
+        "JavaScript",
+        "three.js",
+        "Pyodide",
+        "sql.js",
+        "Python"
+      ],
+      "link": "https://manasnikte.github.io/learning-autopilot/",
+      "linkLabel": "Open the live site",
+      "repo": "https://github.com/ManasNikte/learning-autopilot",
+      "highlights": [
+        "100 concepts as scenes in 5 narrated 3D films",
+        "400 exercises, 100 assignments, 100 coding problems",
+        "Code runs in sandboxed browser workers, no server",
+        "Every reference solution passes every hidden test"
+      ]
+    },
+    {
+      "title": "corn-nir-drift",
+      "category": "Analytics & ML",
+      "description": "An installable Python library for near-infrared spectral modeling on a three-instrument public benchmark: PLS regression and Savitzky–Golay filtering written from scratch and verified against scikit-learn and SciPy, compared against a PyTorch 1-D CNN, with drift detection and automated recalibration on top.",
+      "tech": [
+        "Python",
+        "PyTorch",
+        "scikit-learn",
+        "SciPy"
+      ],
+      "link": "https://github.com/ManasNikte/corn-nir-drift",
+      "linkLabel": "View repository",
+      "highlights": [
+        "The textbook preprocessing recipe doubled PLS error",
+        "Instrument change raised moisture error ~250×",
+        "Drift detector: 0% false alarms, 100% detection",
+        "42 pytest unit and integration tests"
+      ]
+    },
+    {
+      "title": "Computer-Use Automation System",
+      "category": "Software & Systems",
+      "description": "An LLM works out how to drive a legacy bank back-office console once, and that run is frozen into a typed, versioned capability artifact. Production replays the artifact deterministically with no model in the decision loop, and when it cannot safely proceed a human takes over the same live session and hands it back.",
+      "tech": [
+        "Python",
+        "Playwright",
+        "LLM Agents",
+        "Flask"
+      ],
+      "link": "https://github.com/ManasNikte/computer-use-automation-system",
+      "linkLabel": "View repository",
+      "highlights": [
+        "Discovery calls a model; replay cannot reach one",
+        "Human takes the live session, then hands it back",
+        "Same recording reruns on a new tenant at drift=0",
+        "97 tests, 18 driving a real browser end to end"
+      ]
+    },
+    {
+      "title": "Portfolio Genie, a RAG Chatbot",
+      "category": "Analytics & ML",
+      "description": "A chat app that answers questions about my work by retrieving from the actual project READMEs first, so it is grounded in real source material instead of whatever the model already thinks it knows.",
+      "tech": [
+        "LangChain",
+        "Chroma",
+        "Llama 3.3",
+        "Streamlit"
+      ],
+      "link": "https://manasportfolio.streamlit.app/",
+      "linkLabel": "Open live demo",
+      "repo": "https://github.com/ManasNikte/portfolio-rag-chatbot",
+      "highlights": [
+        "13 documents chunked into 70 embedded pieces",
+        "Function calling for structured tech-stack lookups",
+        "Testing caught a false-confidence hallucination",
+        "Every answer cites the chunks it drew from"
+      ]
+    },
+    {
+      "title": "NYC Taxi Lakehouse",
+      "category": "Data Engineering",
+      "description": "A bronze/silver/gold Lakehouse on Databricks that carries three months of NYC Yellow Taxi trips from raw ingestion through cleaning, aggregation, a scheduled DAG, and a published dashboard.",
+      "tech": [
+        "Databricks",
+        "PySpark",
+        "Delta Lake",
+        "Unity Catalog"
+      ],
+      "link": "https://dbc-3ac1fadd-bf87.cloud.databricks.com/dashboardsv3/01f191cc8c2c122388a6b305780f5825/published?o=7474644639605893",
+      "linkLabel": "View live dashboard",
+      "highlights": [
+        "9.55M raw rows ingested, 9.41M after cleaning",
+        "3-task DAG runs end to end in 1m 19s",
+        "Time travel used to recover from a real data bug",
+        "OPTIMIZE/ZORDER compaction: 31 files → 2"
+      ]
+    },
+    {
+      "title": "Streaming Order Pipeline",
+      "category": "Data Engineering",
+      "description": "A producer publishes synthetic order events to a Kafka-compatible topic. A consumer validates them, micro-batches them into DuckDB, and a live dashboard shows throughput and data quality as they change.",
+      "tech": [
+        "Kafka/Redpanda",
+        "Python",
+        "DuckDB",
+        "Streamlit",
+        "Docker"
+      ],
+      "link": "https://github.com/ManasNikte/streaming-order-pipeline",
+      "linkLabel": "View repository",
+      "highlights": [
+        "Full producer → broker → consumer → store loop",
+        "Dead-letter table preserves every rejected event",
+        "Micro-batching on whichever trigger fires first",
+        "Read-only dashboard avoids write-lock contention"
+      ]
+    },
+    {
+      "title": "Olist E-Commerce Analytics",
+      "category": "Data Engineering",
+      "description": "A dbt project on Snowflake that models a nine-table Brazilian e-commerce dataset into a star schema, with an intermediate model that solves a payment fan-out problem before it can inflate any totals.",
+      "tech": [
+        "dbt",
+        "Snowflake",
+        "SQL",
+        "Tableau"
+      ],
+      "link": "https://public.tableau.com/app/profile/manas.nikte/viz/OlistE-commerceAnalytics/Dashboard1?publish=yes",
+      "linkLabel": "View live dashboard",
+      "repo": "https://github.com/ManasNikte/olist-dbt-snowflake-analytics",
+      "highlights": [
+        "Star schema: 1 fact table, 3 dimensions",
+        "33 automated data-quality tests, all passing",
+        "Order-item grain preserves per-seller detail",
+        "Left joins by default so no row drops silently"
+      ]
+    },
+    {
+      "title": "Diabetic Readmission Risk",
+      "category": "Analytics & ML",
+      "description": "A multi-model analysis of 101,766 patient encounters across 130 US hospitals, built to identify high-risk diabetic patients before discharge rather than after readmission.",
+      "tech": [
+        "R",
+        "Logistic Regression",
+        "Random Forest",
+        "XGBoost"
+      ],
+      "link": "https://github.com/ManasNikte/Predicting-30-Day-Hospital-Readmissions-for-Diabetic-Patients",
+      "linkLabel": "View repository",
+      "highlights": [
+        "Polypharmacy tipping point above 20 medications",
+        "Risk score of 4+ maps to 21% readmission odds",
+        "Utilization history beat clinical labs as predictor",
+        "Surfaced a testing-rate equity gap by ethnicity"
+      ]
+    },
+    {
+      "title": "OvaCare – HealthGuard",
+      "category": "Analytics & ML",
+      "description": "An AI healthcare platform for PCOS risk assessment, comparing seven ML algorithms behind an ensemble model, with separate dashboards for patients, doctors, and administrators.",
+      "tech": [
+        "Python",
+        "Flask",
+        "MongoDB",
+        "Scikit-learn"
+      ],
+      "link": "https://ovacare.onrender.com/",
+      "linkLabel": "Open live demo",
+      "highlights": [
+        "93.39% accuracy from the ensemble model",
+        "Seven algorithms trained and compared",
+        "Diagnostic workflow efficiency up 40%",
+        "Published at ICTMT-25, April 2025"
+      ]
+    },
+    {
+      "title": "Client Services Ops Console",
+      "category": "Software & Systems",
+      "description": "A Salesforce data model and automation build for a client-services team, replacing scattered spreadsheets with connected objects, validation rules, and role-based access.",
+      "tech": [
+        "Salesforce",
+        "Flow",
+        "Permission Sets",
+        "SF CLI"
+      ],
+      "link": "https://github.com/ManasNikte/client-services-ops-console",
+      "linkLabel": "View repository",
+      "highlights": [
+        "4 custom objects, master-detail and lookup",
+        "Auto-assigns project managers on record create",
+        "Daily flow alerts on tickets open past 5 days",
+        "3 permission-set personas with distinct access"
+      ]
+    },
+    {
+      "title": "Human Resources Dashboard",
+      "category": "BI & Dashboards",
+      "description": "An HR analytics dashboard over 8,950 synthetic employee records, giving managers self-service views of headcount, demographics, pay, and performance without waiting on a report request.",
+      "tech": [
+        "Tableau",
+        "Python",
+        "Faker"
+      ],
+      "link": "https://github.com/ManasNikte/HR-Tableau-Dashboard",
+      "linkLabel": "View repository",
+      "highlights": [
+        "8,950 employee records modeled",
+        "Hires, actives, and terminations in one view",
+        "Salary compared across gender and education",
+        "Searchable record list with multi-filter drilldown"
+      ]
+    },
+    {
+      "title": "Bike Sales Performance",
+      "category": "BI & Dashboards",
+      "description": "A global sales dashboard that breaks $14.15M of revenue down by product, country, age band, and gender, with year-over-year tracking to guide inventory and marketing calls.",
+      "tech": [
+        "Tableau",
+        "KPI Reporting"
+      ],
+      "link": "https://github.com/ManasNikte/Bike-Sales-Analysis-Tableau-Dashboard",
+      "linkLabel": "View repository",
+      "highlights": [
+        "$14.15M revenue and $5.86M profit analyzed",
+        "Top 10 products ranked by unit volume",
+        "Adults 35–64 identified as largest segment",
+        "Sales mapped across six countries"
+      ]
+    },
+    {
+      "title": "Bank Loan Report",
+      "category": "BI & Dashboards",
+      "description": "An Excel dashboard tracking 38.6K loan applications and $435.8M in funding, built so a credit team can slice default risk by borrower grade and stated loan purpose.",
+      "tech": [
+        "Excel",
+        "Pivot Tables",
+        "Slicers"
+      ],
+      "link": "https://github.com/ManasNikte/Bank-Loan-Excel-Dashboard",
+      "linkLabel": "View repository",
+      "highlights": [
+        "38.6K applications, $435.8M funded",
+        "86.18% good loans against 13.82% bad",
+        "Interest and DTI compared by loan status",
+        "Slicers for grades A–G and loan purpose"
+      ]
+    },
+    {
+      "title": "Washington EV Adoption",
+      "category": "BI & Dashboards",
+      "description": "A Tableau study of electric vehicle registrations across Washington state, covering vehicle type, manufacturer share, county density, and adoption over time.",
+      "tech": [
+        "Tableau",
+        "Geospatial",
+        "Trend Analysis"
+      ],
+      "link": "https://github.com/ManasNikte/Washington-EV-Tableau-Dashboard",
+      "linkLabel": "View repository",
+      "highlights": [
+        "Tesla leads manufacturer share by a wide margin",
+        "King County tops registrations at 242",
+        "Battery EVs dominate over plug-in hybrids",
+        "Registration surges in 2018–19 and again in 2023"
+      ]
+    },
+    {
+      "title": "Movie Data Enrichment ETL",
+      "category": "Data Engineering",
+      "description": "An ETL workflow that scrapes IMDb, cleans up some awkward source formats, and joins the result onto a client catalog. I built it twice, once in Python and once as a visual Alteryx workflow.",
+      "tech": [
+        "Alteryx",
+        "Python",
+        "BeautifulSoup",
+        "SQL"
+      ],
+      "link": "https://github.com/ManasNikte/Movie-Data-Enrichment-Automation-Project",
+      "linkLabel": "View repository",
+      "highlights": [
+        "500 scraped records enriched to 492 clean rows",
+        "Parses \"1.7M\" votes and \"2h 2m\" runtimes",
+        "Same pipeline rebuilt as a visual Alteryx workflow",
+        "Graded 100/100"
+      ]
+    },
+    {
+      "title": "Cat or Dog Classifier",
+      "category": "Analytics & ML",
+      "description": "A convolutional neural network served through a Flask web app, so anyone can upload an image and get a classification back in the browser without touching a notebook.",
+      "tech": [
+        "TensorFlow",
+        "Flask",
+        "Python",
+        "Bootstrap"
+      ],
+      "link": "https://github.com/ManasNikte/cat-dog-flask-app",
+      "linkLabel": "View repository",
+      "highlights": [
+        "78.80% accuracy on the held-out test set",
+        "Two Conv2D layers with max pooling",
+        "64×64 RGB input pipeline",
+        "Upload-to-prediction in one request"
+      ]
+    },
+    {
+      "title": "Evaraa Salon CRM",
+      "category": "Software & Systems",
+      "description": "A production CRM built for a paying client through WitJab, handling appointments, promotions, staff roles, and revenue reporting in one system the owner runs the business on.",
+      "tech": [
+        "PHP",
+        "MySQL",
+        "JavaScript",
+        "AJAX"
+      ],
+      "link": "https://evaraarelaxationsalon.com/",
+      "linkLabel": "Open live site",
+      "highlights": [
+        "Automated appointment scheduling",
+        "Promo engine with email campaigns",
+        "Multi-role access for owner and staff",
+        "Revenue dashboards and an embedded job portal"
+      ]
+    },
+    {
+      "title": "NM Infocom CRM",
+      "category": "Software & Systems",
+      "description": "A full-stack CRM built for an IT services company, covering lead capture through to delivery handoff, with role-based access separating what sales, delivery, and management each see.",
+      "tech": [
+        "PHP",
+        "MySQL",
+        "JavaScript",
+        "Bootstrap"
+      ],
+      "link": "https://nminfocom.com/",
+      "linkLabel": "Open live site",
+      "highlights": [
+        "Role-based access control across three user tiers",
+        "Lead pipeline from enquiry to delivery handoff",
+        "Normalised MySQL schema behind the workflow",
+        "Shipped to a live client team"
+      ]
+    },
+    {
+      "title": "IR Recordings CRM",
+      "category": "Software & Systems",
+      "description": "A booking and client management system for a music production studio, covering session scheduling, artist records, and project tracking. It replaced a workflow that ran on spreadsheets and phone calls.",
+      "tech": [
+        "PHP",
+        "MySQL",
+        "JavaScript"
+      ],
+      "highlights": [
+        "Studio session booking and calendar",
+        "Artist and project record management",
+        "Replaced a manual spreadsheet workflow",
+        "Delivered through WitJab Technologies"
+      ]
+    },
+    {
+      "title": "FlickDrive CRM",
+      "category": "Software & Systems",
+      "description": "A client and project management platform for a media production company, tracking shoots, deliverables, and client approvals through a single pipeline view.",
+      "tech": [
+        "PHP",
+        "MySQL",
+        "JavaScript",
+        "AJAX"
+      ],
+      "highlights": [
+        "Shoot and deliverable tracking per client",
+        "Approval workflow with status history",
+        "Multi-user access for crew and management",
+        "Delivered through WitJab Technologies"
+      ]
+    },
+    {
+      "title": "WitJab Portfolio Platform",
+      "category": "Software & Systems",
+      "description": "WitJab Technologies' own MERN platform: a public marketing site backed by an admin dashboard, so content edits and inbound leads never needed a developer.",
+      "tech": [
+        "React",
+        "Node.js",
+        "Express",
+        "MongoDB"
+      ],
+      "highlights": [
+        "Full MERN stack, admin dashboard included",
+        "Content editable without a redeploy",
+        "Lead capture wired into the sales pipeline",
+        "Built and maintained in production for 3 years"
+      ]
+    }
+  ],
+  "caseStudy": {
+    "project": "Heat Ledger",
+    "category": "Software & Systems",
+    "linkLabel": "Private repository · client data under NDA",
+    "brief": "Three cold-storage plants kept cold by ammonia refrigeration. Every morning an engineer reads the overnight controller reports and writes the review by hand. The job was to do that automatically without becoming one more alarm system nobody reads — those controllers already raised 685 alarms in six months, and 77 of them were never even acknowledged.",
+    "decisions": [
+      {
+        "n": "01",
+        "question": "Should it flag everything that looks wrong?",
+        "obvious": "Set a threshold per room and alarm when the temperature goes over it. That is what the controllers already do.",
+        "chose": "Explain first. Every warm spell is matched against what was actually happening — cleaning, defrost, a delivery, a door held open, the weather — and only what nobody can account for becomes an alert.",
+        "why": "An alarm that is usually noise teaches people to ignore the one that isn't, which is exactly how 77 alarms went unacknowledged. Explaining 2,410 warm spells away left 172 that deserved a person. Most of the value was in what the system refused to send."
+      },
+      {
+        "n": "02",
+        "question": "What is the model allowed to do?",
+        "obvious": "Let the model score every room and raise or lower the alert accordingly. It sees more than the rules do.",
+        "chose": "It can only ever ADD a low-severity check. It cannot remove, delay or downgrade a rule's alert, and it makes no safety call — with a test asserting the rules' output is byte-for-byte identical with the model switched on and off.",
+        "why": "The rules ask whether there was a cause; the model asks whether the cause was big enough, since a delivery explains two degrees in a freezer and not twenty. That judgement is worth having. But a regression quietly suppressing a real alert is a failure you learn about from the plant rather than from a test, and making suppression structurally impossible costs one assertion."
+      },
+      {
+        "n": "03",
+        "question": "Do you trust the numbers your own pipeline produced?",
+        "obvious": "They came out of the pipeline, and the pipeline has tests. Print them in the report.",
+        "chose": "Every number quoted in a morning review is re-read from the original file line before that review can publish. One mismatch blocks it.",
+        "why": "It is the cheapest check in the system and the one that makes everything else believable: 970 numbers across the season, none wrong. Run over the six reviews the engineer wrote by hand, the same check found three wrong numbers in 184 — a pressure quoted in the wrong unit, a low that wasn't the low, and a peak read off the neighbouring row."
+      },
+      {
+        "n": "04",
+        "question": "When should an alert be allowed to send itself?",
+        "obvious": "Once it is accurate enough, stop making a human click. Removing that click is the point of automating it.",
+        "chose": "A type earns it only after 8 of its last 10 closed jobs were real, closed by two different managers — and a single job closed as a false alarm takes it straight back. Ammonia, leaks, gas-sensor checks and whole-plant failures never qualify, however good their record.",
+        "why": "Trust belongs to a specific alert type, has to be revocable, and should be evidenced by people who had no stake in building it. The permanent exclusions carry the real argument: a missed safety alert is not the same class of error as a redundant one, so no track record should buy the right to send one unsupervised."
+      }
+    ],
+    "mistake": {
+      "label": "What I got wrong first",
+      "body": "A whole-plant cooling failure was defined as five or more rooms going warm at once. The first blind run planted a weaker one that warmed four — so instead of a single plant-wide failure it reported four unrelated warm rooms, which is the wrong story and pages the wrong person. The rule now also counts a discharge-pressure crash alongside three warm rooms; receiver level alone still doesn't, because on these plants the receiver swings to empty on ordinary nights. The part I would defend hardest is what came after: I had studied those ten seasons while fixing it, so they were spent as evidence. The published numbers come from ten fresh ones I had never looked at."
+    },
+    "outcome": [
+      "685 controller alarms became 172 real alerts",
+      "Compressor oil loss caught 44 days early",
+      "970 quoted numbers re-checked, zero wrong",
+      "A new client needs one config file, no code"
+    ]
+  },
+  "stack": [
+    {
+      "label": "Software Engineering",
+      "note": "Three years shipping production applications",
+      "series": "s4",
+      "items": [
+        {
+          "name": "React",
+          "si": "react",
+          "domain": "react.dev"
+        },
+        {
+          "name": "Node.js",
+          "si": "nodedotjs",
+          "domain": "nodejs.org"
+        },
+        {
+          "name": "Express",
+          "si": "express",
+          "domain": "expressjs.com"
+        },
+        {
+          "name": "Flask",
+          "si": "flask",
+          "domain": "flask.palletsprojects.com"
+        },
+        {
+          "name": "Django",
+          "si": "django",
+          "domain": "djangoproject.com"
+        },
+        {
+          "name": "FastAPI",
+          "si": "fastapi",
+          "domain": "fastapi.tiangolo.com"
+        },
+        {
+          "name": "PHP",
+          "si": "php",
+          "domain": "php.net"
+        },
+        {
+          "name": "JavaScript",
+          "si": "javascript",
+          "domain": "developer.mozilla.org"
+        },
+        {
+          "name": "Bootstrap",
+          "si": "bootstrap",
+          "domain": "getbootstrap.com"
+        },
+        {
+          "name": "Salesforce",
+          "vlz": "salesforce",
+          "domain": "salesforce.com"
+        },
+        {
+          "name": "Git",
+          "si": "git",
+          "domain": "git-scm.com"
+        },
+        {
+          "name": "Postman",
+          "si": "postman",
+          "domain": "postman.com"
+        },
+        {
+          "name": "Jira",
+          "si": "jira",
+          "domain": "atlassian.com"
+        }
+      ]
+    },
+    {
+      "label": "Cloud & Data Engineering",
+      "note": "Getting clean data to where it's needed",
+      "series": "s2",
+      "items": [
+        {
+          "name": "AWS",
+          "vlz": "amazon_aws",
+          "domain": "aws.amazon.com"
+        },
+        {
+          "name": "Azure",
+          "vlz": "microsoft_azure",
+          "domain": "azure.microsoft.com"
+        },
+        {
+          "name": "Databricks",
+          "si": "databricks",
+          "domain": "databricks.com"
+        },
+        {
+          "name": "Snowflake",
+          "si": "snowflake",
+          "domain": "snowflake.com"
+        },
+        {
+          "name": "dbt",
+          "domain": "getdbt.com"
+        },
+        {
+          "name": "Airflow",
+          "si": "apacheairflow",
+          "domain": "airflow.apache.org"
+        },
+        {
+          "name": "Kafka",
+          "si": "apachekafka",
+          "domain": "kafka.apache.org"
+        },
+        {
+          "name": "Redpanda",
+          "si": "redpanda",
+          "domain": "redpanda.com"
+        },
+        {
+          "name": "Docker",
+          "si": "docker",
+          "domain": "docker.com"
+        },
+        {
+          "name": "PySpark",
+          "si": "apachespark",
+          "domain": "spark.apache.org"
+        },
+        {
+          "name": "Supabase",
+          "si": "supabase",
+          "domain": "supabase.com"
+        }
+      ]
+    },
+    {
+      "label": "AI & LLM Engineering",
+      "note": "Project-proven, not just certified",
+      "series": "s1",
+      "items": [
+        {
+          "name": "Claude API",
+          "si": "anthropic",
+          "domain": "anthropic.com"
+        },
+        {
+          "name": "LangChain",
+          "si": "langchain",
+          "domain": "langchain.com"
+        },
+        {
+          "name": "Chroma",
+          "domain": "trychroma.com"
+        },
+        {
+          "name": "Playwright",
+          "si": "playwright",
+          "domain": "playwright.dev"
+        },
+        {
+          "name": "JSON Schema",
+          "domain": "json-schema.org"
+        },
+        {
+          "name": "Streamlit",
+          "si": "streamlit",
+          "domain": "streamlit.io"
+        }
+      ]
+    },
+    {
+      "label": "Analytics & Modeling",
+      "note": "Finding what the data actually says",
+      "series": "s3",
+      "items": [
+        {
+          "name": "Python",
+          "si": "python",
+          "domain": "python.org"
+        },
+        {
+          "name": "R",
+          "si": "r",
+          "domain": "r-project.org"
+        },
+        {
+          "name": "SQL"
+        },
+        {
+          "name": "Pandas",
+          "si": "pandas",
+          "domain": "pandas.pydata.org"
+        },
+        {
+          "name": "NumPy",
+          "si": "numpy",
+          "domain": "numpy.org"
+        },
+        {
+          "name": "SciPy",
+          "si": "scipy",
+          "domain": "scipy.org"
+        },
+        {
+          "name": "Scikit-learn",
+          "si": "scikitlearn",
+          "domain": "scikit-learn.org"
+        },
+        {
+          "name": "PyTorch",
+          "si": "pytorch",
+          "domain": "pytorch.org"
+        },
+        {
+          "name": "TensorFlow",
+          "si": "tensorflow",
+          "domain": "tensorflow.org"
+        }
+      ]
+    },
+    {
+      "label": "Databases",
+      "note": "Schema design, indexing and query tuning",
+      "series": "ink",
+      "items": [
+        {
+          "name": "MySQL",
+          "si": "mysql",
+          "domain": "mysql.com"
+        },
+        {
+          "name": "PostgreSQL",
+          "si": "postgresql",
+          "domain": "postgresql.org"
+        },
+        {
+          "name": "MongoDB",
+          "si": "mongodb",
+          "domain": "mongodb.com"
+        },
+        {
+          "name": "SQLite",
+          "si": "sqlite",
+          "domain": "sqlite.org"
+        },
+        {
+          "name": "DuckDB",
+          "si": "duckdb",
+          "domain": "duckdb.org"
+        },
+        {
+          "name": "DynamoDB",
+          "domain": "aws.amazon.com"
+        }
+      ]
+    },
+    {
+      "label": "BI & Reporting",
+      "note": "Table stakes, kept where they belong",
+      "series": "ink",
+      "items": [
+        {
+          "name": "Tableau",
+          "domain": "tableau.com"
+        },
+        {
+          "name": "Power BI",
+          "vlz": "microsoft_powerbi",
+          "domain": "powerbi.microsoft.com"
+        },
+        {
+          "name": "Excel",
+          "url": "https://static.cdnlogo.com/logos/m/97/microsoft-excel.svg",
+          "domain": "microsoft.com"
+        },
+        {
+          "name": "Alteryx",
+          "domain": "alteryx.com"
+        },
+        {
+          "name": "Looker",
+          "si": "looker",
+          "domain": "looker.com"
+        }
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Associate Data Engineer in Snowflake",
+      "issuer": "DataCamp",
+      "date": "2026",
+      "skills": [
+        "Snowflake",
+        "Data Modeling",
+        "SQL",
+        "Data Warehousing"
+      ]
+    },
+    {
+      "title": "Associate Data Engineer in Databricks",
+      "issuer": "DataCamp",
+      "date": "2026",
+      "skills": [
+        "Databricks",
+        "PySpark",
+        "Delta Lake",
+        "Lakehouse"
+      ]
+    },
+    {
+      "title": "Building Data Pipelines with Apache Airflow",
+      "issuer": "DataCamp",
+      "date": "2026",
+      "skills": [
+        "Airflow 3.2",
+        "TaskFlow API",
+        "Asset Scheduling"
+      ]
+    },
+    {
+      "title": "Developing AI Applications",
+      "issuer": "DataCamp",
+      "date": "2026",
+      "skills": [
+        "OpenAI API",
+        "Prompt Engineering",
+        "RAG",
+        "LangChain"
+      ]
+    },
+    {
+      "title": "Microsoft Azure Developer Associate (AZ-204)",
+      "issuer": "DataCamp",
+      "date": "2026",
+      "skills": [
+        "Azure",
+        "Azure Functions",
+        "Cosmos DB",
+        "Key Vault"
+      ]
+    },
+    {
+      "title": "AWS Cloud Practitioner (CLF-C02)",
+      "issuer": "DataCamp",
+      "date": "2026",
+      "skills": [
+        "AWS",
+        "S3",
+        "EC2",
+        "IAM"
+      ]
+    },
+    {
+      "title": "Foundations of Software Engineering & Data Management",
+      "issuer": "Northeastern University",
+      "date": "Sep 2025",
+      "id": "68c2e6981c3b3672fb10d6da",
+      "skills": [
+        "Big Data",
+        "Data Management",
+        "Python"
+      ]
+    },
+    {
+      "title": "Financial Markets",
+      "issuer": "Yale University, taught by Prof. Robert Shiller",
+      "date": "Aug 2025",
+      "id": "KULAKZK8M3GK",
+      "skills": [
+        "Financial Markets",
+        "Behavioral Finance",
+        "Risk"
+      ]
+    },
+    {
+      "title": "The Complete Financial Analyst",
+      "issuer": "365 Careers",
+      "date": "Jul 2025",
+      "id": "UC-0b2bf76f-5ea6-494f-bbf2-b424f2ccca01",
+      "skills": [
+        "Excel",
+        "Financial Accounting",
+        "Valuation"
+      ]
+    },
+    {
+      "title": "Machine Learning A-Z: AI, Python & R",
+      "issuer": "Udemy",
+      "date": "Jun 2025",
+      "id": "UC-b0da400a-7e7f-4ba1-8c46-2bc368a19d43",
+      "skills": [
+        "Python",
+        "R",
+        "Machine Learning"
+      ]
+    },
+    {
+      "title": "Data Analysis: SQL, Tableau, Power BI & Excel",
+      "issuer": "Udemy",
+      "date": "May 2025",
+      "id": "UC-b94ad2e8-4174-435a-b68f-feca74edc235",
+      "skills": [
+        "SQL",
+        "Tableau",
+        "Power BI",
+        "Excel"
+      ]
+    },
+    {
+      "title": "Python for Machine Learning with NumPy, Pandas & Matplotlib",
+      "issuer": "Udemy",
+      "date": "Apr 2025",
+      "id": "UC-e62e2c77-a5d1-48ff-9b4a-50abcf344cd9",
+      "skills": [
+        "Python",
+        "NumPy",
+        "Pandas",
+        "Matplotlib"
+      ]
+    },
+    {
+      "title": "Python for Data Science",
+      "issuer": "Udemy",
+      "date": "Apr 2025",
+      "id": "UC-a3344690-c104-4981-8c4e-936f6f29f94b",
+      "skills": [
+        "Python",
+        "Data Science"
+      ]
+    },
+    {
+      "title": "Linode: Web Server and Database Foundations",
+      "issuer": "Udemy",
+      "date": "Jun 2024",
+      "id": "UC-74ad0103-2e4f-4ff3-96c6-4341518b47f4",
+      "skills": [
+        "Linux",
+        "SQL",
+        "NoSQL"
+      ]
+    },
+    {
+      "title": "MERN Stack: MongoDB, Express, React and NodeJS",
+      "issuer": "Udemy",
+      "date": "Sep 2023",
+      "id": "UC-8bf6d52d-7280-4295-84b8-ae8adab4f47",
+      "skills": [
+        "MongoDB",
+        "React",
+        "Express",
+        "Node.js"
+      ]
+    },
+    {
+      "title": "PHP Crash Course",
+      "issuer": "Udemy",
+      "date": "Jul 2022",
+      "id": "UC-89037678-f5d0-4591-abd3-fdbbdf61a00e",
+      "skills": [
+        "PHP",
+        "Databases",
+        "Backend"
+      ]
+    },
+    {
+      "title": "The Complete Web Developer",
+      "issuer": "Zero To Mastery Academy",
+      "date": "Apr 2022",
+      "id": "UC-3488176a-51bf-4122-956a-7769c34e4815",
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React"
+      ]
+    },
+    {
+      "title": "Advanced Search Engine Optimization",
+      "issuer": "Simplilearn",
+      "date": "Nov 2021",
+      "id": "3043293",
+      "skills": [
+        "SEO",
+        "Digital Marketing"
+      ]
+    }
+  ],
+  "offScreen": [
+    {
+      "label": "Hiking",
+      "detail": "Over 30 hikes across the Western Ghats and the Himalayas"
+    },
+    {
+      "label": "Fitness",
+      "detail": "Training consistently since 2022"
+    },
+    {
+      "label": "Mentoring",
+      "detail": "Helping juniors think through analytics and early career choices"
+    },
+    {
+      "label": "Learning",
+      "detail": "Usually part way through learning another BI or data tool"
+    }
+  ]
+}
