@@ -3,14 +3,14 @@
     {
       "title": "Graduate Teaching Assistant",
       "company": "Northeastern University, Experiential Digital Global Education (EDGE)",
-      "period": "Sep 2025 – Present",
+      "period": "Sep 2025 – Dec 2026",
       "location": "Boston, MA",
       "employment": "Part-time",
       "description": [
-        "Teaching assistant for Introduction to Business Analytics, delivered online through the EDGE team; recommended for the role by the course instructor and the main point of contact for a cohort of 91 students.",
-        "Monitor learner performance metrics across the cohort and reach out early to students falling behind, rather than after they have already missed a deadline.",
-        "Answer 40+ forum posts and support tickets a week, and pass recurring student questions back to the instructor as concrete fixes to the course.",
-        "Log course and grading changes as they happen so the full four-person course team works from one current record."
+        "Teaching assistant for MISM 6400 Introduction to Business Analytics, delivered online through the EDGE team; recommended for the role by the course instructor and the main point of contact for a cohort of 101 students.",
+        "Monitored learner performance metrics across the cohort and reached out early to students falling behind, rather than after they had already missed a deadline.",
+        "Answered 40+ forum posts and support tickets a week, and passed recurring student questions back to the instructor as concrete fixes to the course.",
+        "Logged course and grading changes as they happened so the full four-person course team worked from one current record."
       ],
       "skills": [
         "Teaching",
@@ -28,8 +28,8 @@
       "location": "Boston, MA",
       "employment": "Part-time",
       "description": [
-        "Handle visitor and guest management for university residence halls, checking credentials and authorizing entry for residents and their guests.",
-        "Keep access records accurate and follow university safety and escalation procedures on every shift."
+        "Handled visitor and guest management for university residence halls, checking credentials and authorizing entry for residents and their guests.",
+        "Kept access records accurate and followed university safety and escalation procedures on every shift."
       ],
       "skills": [
         "Visitor Management",
@@ -70,8 +70,8 @@
       "location": "Mumbai, Maharashtra",
       "employment": "Part-time",
       "description": [
-        "Built Tableau dashboards tracking production costs and timelines, replacing manual Excel reporting.",
-        "Ran revenue analysis that identified low-margin accounts, helping leadership reallocate toward higher-margin work."
+        "Worked with leadership to define reporting requirements and built Tableau dashboards that replaced manual, spreadsheet-based reporting with self-service views.",
+        "Analyzed revenue by product and service line and presented findings that informed leadership's resource-reallocation decisions."
       ],
       "skills": [
         "Tableau",
@@ -88,16 +88,17 @@
       "location": "Mumbai, Maharashtra",
       "employment": "Internship · Hybrid",
       "description": [
-        "Profiled and rewrote 20+ SQL queries and API endpoints, cutting page-load time by roughly 30%.",
-        "Led knowledge-sharing sessions on SQL optimization for a 10-person engineering team.",
-        "Hardened the application against SQL injection by applying OWASP standards."
+        "Audited a production PHP/MySQL codebase and fixed SQL injection vulnerabilities with parameterized queries.",
+        "Profiled and rewrote 20+ SQL queries and API endpoints, removing redundant joins and improving indexing to cut average page-load time by roughly 30%.",
+        "Led knowledge-sharing sessions on SQL optimization and security for a 10-person engineering team."
       ],
       "skills": [
         "SQL",
-        "React.js",
+        "MySQL",
         "PHP",
         "JavaScript",
-        "API Optimization"
+        "Query Optimization",
+        "Application Security"
       ],
       "type": "work"
     },
@@ -129,57 +130,14 @@
       "type": "work"
     },
     {
-      "title": "Campus Ambassador",
-      "company": "International MUN",
-      "period": "Dec 2021 – Jan 2022",
-      "location": "Remote",
-      "description": [
-        "Promoted international Model United Nations conferences and engaged students to increase participation."
-      ],
-      "skills": [
-        "Leadership",
-        "Communication",
-        "Marketing"
-      ],
-      "type": "work"
-    },
-    {
-      "title": "Campus Ambassador",
-      "company": "TechLearn.live",
-      "period": "Nov 2021 – Dec 2021",
-      "location": "Remote",
-      "description": [
-        "Represented TechLearn.live on campus, organizing workshops and promoting technical learning resources."
-      ],
-      "skills": [
-        "Community Building",
-        "Public Speaking"
-      ],
-      "type": "work"
-    },
-    {
-      "title": "Business Development & Marketing Intern",
-      "company": "Tutedude",
-      "period": "Nov 2021 – Dec 2021",
-      "location": "Remote",
-      "description": [
-        "Supported business development strategy and marketing campaigns to expand the platform's reach."
-      ],
-      "skills": [
-        "Business Development",
-        "Marketing Strategy"
-      ],
-      "type": "work"
-    },
-    {
       "title": "MS in Business Analytics",
       "company": "Northeastern University, D'Amore-McKim School of Business",
       "period": "Sep 2025 – Dec 2026",
       "location": "Boston, MA",
-      "employment": "Expected Dec 2026",
+      "employment": "Completed Dec 2026",
       "description": [
         "Coursework: Statistical Modeling, Data Management & Big Data, Machine Learning, Business Intelligence, Data Mining, Supply Chain Analytics, Information Visuals & Dashboards.",
-        "Building business strategy and analytics on top of a computer engineering foundation."
+        "Built business strategy and analytics on top of a computer engineering foundation."
       ],
       "skills": [
         "Statistical Modeling",
@@ -1145,7 +1103,7 @@
       ]
     },
     {
-      "title": "Microsoft Azure Developer Associate (AZ-204)",
+      "title": "AZ-204 Azure Developer Exam-Prep Track",
       "issuer": "DataCamp",
       "date": "2026",
       "skills": [
@@ -1156,7 +1114,7 @@
       ]
     },
     {
-      "title": "AWS Cloud Practitioner (CLF-C02)",
+      "title": "AWS Cloud Practitioner (CLF-C02) Exam-Prep Track",
       "issuer": "DataCamp",
       "date": "2026",
       "skills": [

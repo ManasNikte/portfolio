@@ -457,7 +457,7 @@ function run(cmd: string, open: Open): Line[] | 'clear' {
       return [
         out('Manas Nikte, software, data and AI engineer.', 'accent'),
         out('3 years shipping production software to paying clients in Mumbai.'),
-        out('MS Business Analytics @ Northeastern, Boston. Graduate TA.'),
+        out('MS Business Analytics @ Northeastern, Boston, Dec 2026.'),
         out('Open to full-time roles from February 2027.'),
         out("Type 'help' to look around.", 'dim'),
       ]

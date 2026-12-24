@@ -54,7 +54,7 @@ export const journey: Stop[] = [
     headline: 'Moved to the US to go deeper on data and AI systems.',
     entries: [
       { kind: 'study', title: 'MS in Business Analytics', org: "Northeastern University, D'Amore-McKim", when: 'Sep 2025 – Dec 2026' },
-      { kind: 'work', title: 'Graduate Teaching Assistant', org: 'Northeastern EDGE', when: 'Sep 2025 – present' },
+      { kind: 'work', title: 'Graduate Teaching Assistant', org: 'Northeastern EDGE', when: 'Sep 2025 – Dec 2026' },
     ],
     built: [
       { title: 'Diabetic Readmission Risk', when: 'Sep – Dec 2025' },
@@ -100,11 +100,11 @@ export const journey: Stop[] = [
     when: 'Now',
     lat: 42.3601,
     lon: -71.0589,
-    headline: 'Graduating December 2026. Open to full-time roles from February 2027.',
+    headline: 'Graduated December 2026. Open to full-time roles from February 2027.',
     entries: [
       { kind: 'work', title: 'RSO Proctor', org: 'Northeastern University', when: 'Aug – Dec 2026' },
-      { kind: 'work', title: 'Graduate Teaching Assistant', org: 'Northeastern EDGE', when: 'Sep 2025 – present' },
-      { kind: 'study', title: 'MS in Business Analytics', org: 'Expected Dec 2026', when: '' },
+      { kind: 'work', title: 'Graduate Teaching Assistant', org: 'Northeastern EDGE', when: 'Sep 2025 – Dec 2026' },
+      { kind: 'study', title: 'MS in Business Analytics', org: 'Completed Dec 2026', when: '' },
     ],
     built: [
       { title: 'Olist E-Commerce Analytics', when: 'May – Jun 2026' },
