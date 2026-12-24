@@ -1,8 +1,8 @@
-import { scrollToEl } from '../lib/smoothScroll'
+import { scrollToEl, scrollToY } from '../lib/smoothScroll'
 import { lazy, Suspense, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { animate, AnimatePresence, motion, useMotionValueEvent, useScroll, useTransform, type MotionValue } from 'motion/react'
 import ScreenOS from '../os/ScreenOS'
-import { PHASE, journeyState, type JourneyState } from '../scene/phase'
+import { PHASE, journeyState, settleTarget, type JourneyState } from '../scene/phase'
 import { journey } from '../data/journey'
 import { useMedia } from '../lib/useMedia'
 import { IconBriefcase, IconCap } from '../os/icons'
@@ -212,6 +212,70 @@ export function Intro({ onOpenProject }: { onOpenProject: (t: string) => void })
   }
   useMotionValueEvent(scrollYProgress, 'change', sync)
   useEffect(() => sync(scrollYProgress.get()), [scrollYProgress]) // eslint-disable-line react-hooks/exhaustive-deps
+
+  // Settle: when scrolling comes to rest in the middle of a move (a flight, the lid, the dive into the
+  // screen), glide on to the end of that move in the direction the reader was going.
+  useEffect(() => {
+    if (reduced) return
+    let timer = 0
+    let last = scrollYProgress.get()
+    let dir = 0
+    let touching = false
+    let settling = false
+    const settle = () => {
+      const el = ref.current
+      if (!el || touching || settling) return
+      const p = scrollYProgress.get()
+      if (p <= 0 || p >= 1) return
+      const to = settleTarget(p, dir)
+      if (to === null) return
+      const len = el.offsetHeight - window.innerHeight
+      const top = el.offsetTop + to * len
+      const dist = Math.abs(top - window.scrollY)
+      if (dist < 4) return
+      settling = true
+      scrollToY(top, {
+        duration: Math.min(1.6, Math.max(0.6, dist / 1400)),
+        onComplete: () => {
+          settling = false
+        },
+      })
+      // a safety release in case the glide is interrupted by the reader
+      window.setTimeout(() => (settling = false), 1800)
+    }
+    const onScroll = () => {
+      const p = scrollYProgress.get()
+      if (Math.abs(p - last) > 0.0002) dir = Math.sign(p - last)
+      last = p
+      window.clearTimeout(timer)
+      timer = window.setTimeout(settle, 160)
+    }
+    const down = () => {
+      touching = true
+      settling = false
+    }
+    const up = () => {
+      touching = false
+      window.clearTimeout(timer)
+      timer = window.setTimeout(settle, 220)
+    }
+    const userInput = () => {
+      settling = false
+    }
+    window.addEventListener('scroll', onScroll, { passive: true })
+    window.addEventListener('touchstart', down, { passive: true })
+    window.addEventListener('touchend', up, { passive: true })
+    window.addEventListener('touchcancel', up, { passive: true })
+    window.addEventListener('wheel', userInput, { passive: true })
+    return () => {
+      window.clearTimeout(timer)
+      window.removeEventListener('scroll', onScroll)
+      window.removeEventListener('touchstart', down)
+      window.removeEventListener('touchend', up)
+      window.removeEventListener('touchcancel', up)
+      window.removeEventListener('wheel', userInput)
+    }
+  }, [reduced, scrollYProgress])
 
   const nameOpacity = useTransform(scrollYProgress, [0, 0.07, 0.13], [1, 1, 0])
   const nameY = useTransform(scrollYProgress, [0, 0.13], ['0%', '-14%'])

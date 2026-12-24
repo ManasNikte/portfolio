@@ -23,9 +23,18 @@ export function startSmoothScroll() {
   })
 }
 
-export function scrollToY(top: number, opts: { immediate?: boolean } = {}) {
-  if (lenis) lenis.scrollTo(top, { immediate: opts.immediate, duration: 1.4 })
-  else window.scrollTo({ top, behavior: opts.immediate ? 'auto' : 'smooth' })
+export function scrollToY(top: number, opts: { immediate?: boolean; duration?: number; onComplete?: () => void } = {}) {
+  if (lenis) {
+    lenis.scrollTo(top, {
+      immediate: opts.immediate,
+      duration: opts.duration ?? 1.4,
+      easing: (t) => 1 - Math.pow(1 - t, 3),
+      onComplete: opts.onComplete,
+    })
+  } else {
+    window.scrollTo({ top, behavior: opts.immediate ? 'auto' : 'smooth' })
+    if (opts.onComplete) window.setTimeout(opts.onComplete, (opts.duration ?? 1) * 1000)
+  }
 }
 
 export function scrollToEl(el: Element | null, opts: { immediate?: boolean } = {}) {

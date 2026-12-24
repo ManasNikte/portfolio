@@ -38,3 +38,34 @@ export function journeyState(p: number): JourneyState {
   }
   return { active, stop: SCHED.length - 1, flying: false, leg: -1, t: 0 }
 }
+
+/**
+ * Stretches of the intro that are motion, not a place to rest: the lid opening, the pull-back onto
+ * the map, every flight, the return to full size, and the dive into the screen. If scrolling stops
+ * inside one, the intro glides on to its end (or back to its start), so it never parks mid-air.
+ */
+export const TRANSITIONS: [number, number][] = (() => {
+  const [a, b] = PHASE.journey
+  const at = (u: number) => a + u * (b - a)
+  const out: [number, number][] = [
+    [0.015, 0.13], // lid opens, tools fly in
+    [PHASE.pull[0] - 0.01, at(SCHED[0].hold[1] * 0.5)], // pull back onto Mumbai
+  ]
+  for (const s of SCHED) if (s.fly) out.push([at(s.fly[0]), at(s.fly[1])])
+  out.push([PHASE.ret[0], PHASE.ret[1]], [PHASE.zoom[0], PHASE.hold + 0.005])
+  return out
+})()
+
+/** Where to settle if scrolling stops at p, given the last direction of travel; null if p is a resting spot. */
+export function settleTarget(p: number, dir: number): number | null {
+  for (const [s, e] of TRANSITIONS) {
+    if (p > s + 0.002 && p < e - 0.002) {
+      const f = (p - s) / (e - s)
+      // follow the direction of travel, unless the reader barely left the other end
+      if (dir > 0) return f < 0.08 ? s : e
+      if (dir < 0) return f > 0.92 ? e : s
+      return f < 0.5 ? s : e
+    }
+  }
+  return null
+}
