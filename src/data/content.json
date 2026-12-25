@@ -334,24 +334,26 @@
       ]
     },
     {
-      "title": "Learning Auto Pilot",
+      "title": "InterviewMax",
       "category": "Software & Systems",
-      "description": "A personal course platform for the five subjects of software engineering interviews: DSA, SQL, APIs, system design and microservices. Each of 100 concepts is taught as a scene in a narrated 3D film, then followed by exercises, a hands-on assignment and a LeetCode-style coding problem with hidden tests, all on a weekly plan that says whether you are on track. Learner code runs in the browser in sandboxed workers: JavaScript in a Web Worker, Python in Pyodide, SQL in sql.js. It is a static site with no server and no sign-up.",
+      "description": "An interview-prep platform for seven subjects of software engineering: DSA, SQL, APIs, system design, microservices, production engineering and AI engineering. Each of its 140 lessons has its own 2.5 to 3 minute narrated 3D video (three.js scenes, a Kokoro voice, every line checked by Whisper), followed by exercises, a hands-on assignment and a LeetCode-style coding problem with hidden tests, on a weekly plan that says whether you are on track. Learners sign in with Supabase accounts under row-level security and a Turnstile bot check; videos are AES-128 encrypted and streamed only to signed-in learners through a Cloudflare Worker; finishing a course issues a certificate anyone can verify. Learner code runs in sandboxed browser workers: JavaScript in a Web Worker, Python in Pyodide, SQL in sql.js.",
       "tech": [
         "JavaScript",
         "three.js",
+        "Supabase",
+        "Cloudflare Workers",
         "Pyodide",
         "sql.js",
         "Python"
       ],
-      "link": "https://manasnikte.github.io/learning-autopilot/",
+      "link": "https://manasnikte.github.io/interviewmax/",
       "linkLabel": "Open the live site",
-      "repo": "https://github.com/ManasNikte/learning-autopilot",
+      "repo": "https://github.com/ManasNikte/interviewmax",
       "highlights": [
-        "100 concepts as scenes in 5 narrated 3D films",
-        "400 exercises, 100 assignments, 100 coding problems",
-        "Code runs in sandboxed browser workers, no server",
-        "Every reference solution passes every hidden test"
+        "140 lessons, each with its own narrated 3D video",
+        "560 exercises, 140 assignments, 140 coding problems",
+        "Encrypted video streaming for signed-in learners only",
+        "Accounts, admin dashboard and verifiable certificates"
       ]
     },
     {

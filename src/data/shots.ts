@@ -17,13 +17,13 @@ export const shots: Record<string, Shot[]> = {
     s('job-autopilot-charts.jpg', 'Weekly charts of the application pipeline', 1600, 634),
     s('job-autopilot-assessments.jpg', 'Assessments page', 1600, 1000),
   ],
-  // Live site (manasnikte.github.io/learning-autopilot) captured in its dark theme, fresh progress.
-  'Learning Auto Pilot': [
-    s('la-film.jpg', 'A lesson: the sliding window scene of the narrated 3D DSA film, with key points and transcript', 1600, 1000),
-    s('la-code.jpg', 'The LeetCode-style code step: problem, examples and an editor that runs hidden tests in the browser', 1600, 1000),
-    s('la-dashboard.jpg', "Dashboard: this week's lessons, the weekly goal and progress across the five courses", 1600, 1000),
-    s('la-course.jpg', 'The system design course: 20 concepts, each a scene of one film', 1600, 1000),
-    s('la-planner.jpg', 'Weekly plan: pace, study days, and every lesson laid out week by week', 1600, 1000),
+  // Live site (manasnikte.github.io/interviewmax) captured in its dark theme with demo progress (local profile).
+  'InterviewMax': [
+    s('im-lesson.jpg', "A lesson's own narrated 3D video: cyclic sort, with chapters and the viewer's watermark", 1600, 1000),
+    s('im-code.jpg', 'The LeetCode-style code step: problem, examples, and an editor whose submission passed every hidden test', 1600, 1000),
+    s('im-dashboard.jpg', "Dashboard: this week's lessons, the weekly goal, my courses and study activity", 1600, 1000),
+    s('im-courses.jpg', 'Seven courses of 20 lessons each, with the ones in my plan marked', 1600, 1000),
+    s('im-assignment.jpg', 'An assignment: numbered steps, what to hand in, a starter template and answers hidden until opened', 1600, 1000),
   ],
   'Portfolio Genie, a RAG Chatbot': [
     s('rag-app.jpg', 'Portfolio Genie answering a question with cited sources', 1600, 800),

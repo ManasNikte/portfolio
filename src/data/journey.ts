@@ -116,7 +116,7 @@ export const journey: Stop[] = [
       { title: 'corn-nir-drift', when: 'Oct 2026' },
       { title: 'Job Autopilot', when: 'Oct 2026 – now' },
       { title: 'Heat Ledger', when: 'Fall 2026' },
-      { title: 'Learning Auto Pilot', when: 'Dec 2026' },
+      { title: 'InterviewMax', when: 'Dec 2026' },
     ],
   },
 ]

@@ -134,7 +134,7 @@ export function Numbers() {
 const FEATURED = [
   'Heat Ledger',
   'Job Autopilot',
-  'Learning Auto Pilot',
+  'InterviewMax',
   'corn-nir-drift',
   'Portfolio Genie, a RAG Chatbot',
   'NYC Taxi Lakehouse',
